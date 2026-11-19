@@ -230,17 +230,15 @@ body.hollywood-bark {
   color: var(--hb-raspberry);
 }
 .hollywood-bark .social-icon i:hover { background: var(--hb-blush); }
-/* The new reference symbol uses a mask: an exact brand-color silhouette on
-   light backgrounds and a cream inverse on raspberry, with no black matte. */
+/* Use a real image with intrinsic dimensions. CSS masks can render transparent
+   on local-file pages and are not required for the logo to remain visible. */
 .hollywood-bark .hb-brand .hb-logo {
   display: block;
   flex-shrink: 0;
   width: 72px;
   height: auto;
-  aspect-ratio: 3 / 2;
-  background: var(--hb-raspberry);
-  -webkit-mask: url('../img/hollywood-bark-mark-raspberry.png') center / contain no-repeat;
-  mask: url('../img/hollywood-bark-mark-raspberry.png') center / contain no-repeat;
+  max-width: 100%;
+  object-fit: contain;
 }
 .hollywood-bark footer .hb-brand {
   display: inline-flex;
@@ -250,6 +248,8 @@ body.hollywood-bark {
 }
 .hollywood-bark footer .hb-brand .hb-logo {
   width: 160px;
+  padding: 12px;
+  border-radius: 18px;
   background: var(--hb-cream);
 }
 .hb-wordmark strong {

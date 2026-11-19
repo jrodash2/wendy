@@ -36,7 +36,7 @@ Original carousel, template classes, decorations, hover effects and vendor scrip
 
 ## Remaining assets
 
-The current logo is the paw/heart with dog and cat, alongside the Hollywood Bark wordmark and Pet Sitting Services LLC subtitle. The symbol was prepared with an image-editing model from the owner-supplied November logo reference; it is an adaptation, not the original vector/master file. CSS masks render it in exact raspberry on light surfaces and cream on the raspberry footer. The previous tree logo file is retained only as a historical asset and is no longer used by the landing page.
+The current logo is the paw/heart with dog and cat, alongside the Hollywood Bark wordmark and Pet Sitting Services LLC subtitle. The symbol was prepared with an image-editing model from the owner-supplied November logo reference; it is an adaptation, not the original vector/master file. The logo is loaded as a regular PNG image with intrinsic dimensions, without CSS masks. The footer displays it on a small cream panel against the raspberry background. The brand stylesheet URL is versioned so browsers refresh the old mask-based styles. The previous tree logo file is retained only as a historical asset and is no longer used by the landing page.
 
 The final palette replaces the previous blue scheme. Its six tokens live in `hollywood-brand.css`: blush `#F5D7E1`, raspberry `#A90A41`, deep raspberry `#790A2B`, petal `#D990AB`, cream `#FDF7F3`, and plum text `#4A1224`. Petal is used for borders and decoration, not small reading text. Template animations and photographs retain their behavior/colors. The November written request takes precedence over the old reference HTML’s historical note that the logo concept was pending.
 

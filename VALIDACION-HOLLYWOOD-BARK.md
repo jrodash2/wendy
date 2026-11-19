@@ -71,3 +71,10 @@ Se mantienen servicios, precios, políticas, teléfono, enlaces de reserva e int
 Validación de la identidad final: Chromium en 1440, 1280, 1024, 768, 390 y 320 px; navegación móvil, carrusel y pausa, acordeones, estados hover, operación con teclado, logos mediante máscaras y ausencia de desbordamiento horizontal. No se detectaron errores JavaScript, recursos fallidos ni respuestas HTTP de error. Se verificó que el texto de servicios, precios y políticas coincide con la versión anterior, salvo el acento emoji de marca.
 
 Contraste calculado: frambuesa/blush 5.59:1; crema/frambuesa 7.05:1; vino ciruela/crema 14.09:1; frambuesa profunda/blush 8.30:1. Los cuatro pares superan 4.5:1. También se comprobó el botón del footer al pasar el cursor, con texto profundo sobre blush.
+
+
+## Corrección de visibilidad del logo — 19 de noviembre de 2026
+
+Tras el reporte de que solo se veía el nombre, se retiró la dependencia de máscaras CSS del logo. Encabezado y footer cargan ahora el PNG como imágenes HTML normales, con dimensiones intrínsecas de 1520 × 1035, ancho responsive y alto automático. El footer coloca el símbolo sobre una superficie crema. Se versionó la URL del CSS de marca para refrescar los estilos anteriores en caché.
+
+Validación en Chromium a 1280, 768, 500, 390 y 320 px, desactivando explícitamente las máscaras CSS y `aspect-ratio`: ambas imágenes cargan, sus dimensiones naturales son correctas y se muestran sin afectar el menú ni provocar desbordamiento horizontal. Se inspeccionaron capturas del encabezado y footer. Sin errores JavaScript ni recursos fallidos. La comprobación se realizó sobre HTTP local; no identifica con certeza el navegador o modo de apertura que originó la incidencia del cliente.
