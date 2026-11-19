@@ -48,3 +48,26 @@ Se aplicaron los cinco textos adicionales indicados por la propietaria:
 Se eliminaron de la landing el cobro en periodos de 24 horas, los antiguos recargos de +$20/+$40 por retraso y el horario de entregas matutinas. Los precios regulares por noche y las reglas festivas permanecen como estaban.
 
 Validación de esta actualización: Chromium en 1280 y 390 px, coincidencia de los cinco textos, apertura de acordeones, subtítulo CPR sin recortes, sin desbordamiento horizontal ni errores JavaScript/recursos.
+
+
+## Actualización de identidad — 19 de noviembre de 2026
+
+La paleta final aprobada el 13 de noviembre sustituye la paleta azul documentada en la revisión anterior:
+
+| Uso | Color |
+|---|---|
+| Fondo blush | `#F5D7E1` |
+| Color principal frambuesa | `#A90A41` |
+| Frambuesa profunda / hover | `#790A2B` |
+| Bordes y detalles rosa pétalo | `#D990AB` |
+| Superficies de lectura crema | `#FDF7F3` |
+| Texto vino ciruela | `#4A1224` |
+
+Se actualizan encabezado, hero, textos, botones, estados hover/activo, acordeones, tarjetas, footer, iconos decorativos, loader, progreso, favicon y metadato del navegador. El acento emoji pasa a 🌸. El nuevo símbolo de huella/corazón con perro y gato sustituye al árbol y conserva el menú compacto y el nombre con la tipografía original. Se usa frambuesa sobre crema y la versión inversa en crema sobre frambuesa. El símbolo se preparó con IA a partir de la imagen adjunta; no se presenta como el archivo vectorial original.
+
+Se mantienen servicios, precios, políticas, teléfono, enlaces de reserva e interacciones existentes. El HTML de paleta adjunto se conserva como referencia en `docs/brand/`, separado del contenido público de la landing.
+
+
+Validación de la identidad final: Chromium en 1440, 1280, 1024, 768, 390 y 320 px; navegación móvil, carrusel y pausa, acordeones, estados hover, operación con teclado, logos mediante máscaras y ausencia de desbordamiento horizontal. No se detectaron errores JavaScript, recursos fallidos ni respuestas HTTP de error. Se verificó que el texto de servicios, precios y políticas coincide con la versión anterior, salvo el acento emoji de marca.
+
+Contraste calculado: frambuesa/blush 5.59:1; crema/frambuesa 7.05:1; vino ciruela/crema 14.09:1; frambuesa profunda/blush 8.30:1. Los cuatro pares superan 4.5:1. También se comprobó el botón del footer al pasar el cursor, con texto profundo sobre blush.

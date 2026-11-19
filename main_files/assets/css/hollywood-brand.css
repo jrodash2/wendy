@@ -1,97 +1,180 @@
-/* Hollywood Bark's blue identity. Scoped overrides preserve the template itself. */
+/* Wendy's final palette, approved November 13, 2026.
+   Brand colors stay here; template layout and vendor effects remain intact. */
 :root {
-  --hb-blue: #1663b4;
-  --hb-blue-dark: #104d8d;
-  --hb-sky: #bfe6ff;
-  --hb-blue-wash: #eff8ff;
-  /* One-color treatment for the template's decorative raster illustrations. */
-  --hb-art-blue: brightness(0) saturate(100%) invert(30%) sepia(94%) saturate(1141%) hue-rotate(186deg) brightness(88%) contrast(92%);
+  --hb-blush: #F5D7E1;
+  --hb-raspberry: #A90A41;
+  --hb-deep: #790A2B;
+  --hb-petal: #D990AB;
+  --hb-cream: #FDF7F3;
+  --hb-plum: #4A1224;
+  --hb-primary: var(--hb-raspberry);
+  --hb-accent: var(--hb-petal);
+  --hb-ink: var(--hb-plum);
+  --hb-art-raspberry: brightness(0) saturate(100%) invert(13%) sepia(88%) saturate(3496%) hue-rotate(328deg) brightness(83%) contrast(105%);
 }
 
-.hollywood-bark .hb-brand,
-.hollywood-bark .hb-brand:hover {
-  color: #000;
+body.hollywood-bark {
+  background: var(--hb-cream);
+  color: var(--hb-plum);
+}
+.hollywood-bark :is(p, li, small, caption, th, td, a, button) {
+  color: var(--hb-plum);
+}
+.hollywood-bark :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--hb-raspberry);
+}
+.hollywood-bark :is(.hb-brand, .hb-brand:hover) { color: var(--hb-raspberry); }
+.hollywood-bark .hb-pullquote { color: var(--hb-deep); }
+.hollywood-bark :focus-visible {
+  outline: 3px solid var(--hb-deep);
+  outline-offset: 5px;
+}
+.hollywood-bark :is(.hb-header, .hb-skip) {
+  background: var(--hb-cream);
 }
 .hollywood-bark .hb-header .top-bar,
-.hollywood-bark .preloader,
-.hollywood-bark .button,
-.hollywood-bark .widget-title .boder,
-.hollywood-bark .hero-two-slider .owl-nav i:hover,
-.hollywood-bark .social-icon i:hover {
-  background-color: var(--hb-blue);
+.hollywood-bark .preloader {
+  background-color: var(--hb-raspberry);
 }
-.hollywood-bark .dot-1 { background-color: var(--hb-sky); }
-.hollywood-bark .dot-2 { background-color: var(--hb-blue-dark); }
+.hollywood-bark .hb-header .hb-top,
+.hollywood-bark .hb-header .hb-top a {
+  color: var(--hb-cream);
+}
+.hollywood-bark .dot-1 { background-color: var(--hb-blush); }
+.hollywood-bark .dot-2 { background-color: var(--hb-deep); }
+.hollywood-bark .dot-3 { background-color: var(--hb-petal); }
+.hollywood-bark .hero-two,
+.hollywood-bark .hb-about,
+.hollywood-bark .hb-rate-details,
+.hollywood-bark #contact {
+  background-color: var(--hb-blush);
+}
+.hollywood-bark :is(.hb-reviews, .hb-policies) {
+  background: var(--hb-blush);
+}
+.hollywood-bark .hb-pullquote { border-color: var(--hb-petal); }
+.hollywood-bark .hb-trust { border-color: var(--hb-petal); }
+.hollywood-bark .hb-trust span,
+.hollywood-bark .hb-review-seal > span {
+  color: var(--hb-deep);
+}
+.hollywood-bark .hb-review-seal {
+  background: var(--hb-cream);
+  border: 2px dashed var(--hb-petal);
+}
+.hollywood-bark .hb-review-seal strong { color: var(--hb-deep); }
 .hollywood-bark .button,
-.hollywood-bark .button:hover,
-.hollywood-bark .package-text .button,
-.hollywood-bark .package-text .button:hover {
-  background-color: var(--hb-blue);
-  color: #fff;
+.hollywood-bark .package-text .button {
+  background-color: var(--hb-raspberry);
+  color: var(--hb-cream);
 }
 .hollywood-bark .button:hover,
 .hollywood-bark .package-text .button:hover {
-  background-color: var(--hb-blue-dark);
+  background-color: var(--hb-deep);
+  color: var(--hb-cream);
 }
 .hollywood-bark .button:before,
-.hollywood-bark .hero-two-slider .owl-nav i:hover,
 .hollywood-bark .package figure > img {
-  border-color: var(--hb-blue);
+  border-color: var(--hb-raspberry);
 }
 .hollywood-bark .heading h6,
 .hollywood-bark .package-text h4,
 .hollywood-bark ul.list li i,
 .hollywood-bark .widget-title li a:hover,
 .hollywood-bark .hb-header nav li > a:hover,
+.hollywood-bark .hb-header nav a[aria-current="location"],
 .hollywood-bark .hb-text-link:hover,
 .hollywood-bark .hb-trust a:hover,
 .hollywood-bark .hb-contact-card a:not(.button):hover {
-  color: var(--hb-blue);
+  color: var(--hb-raspberry);
 }
-.hollywood-bark .package-text > i,
-.hollywood-bark .accordion-item .icon,
-.hollywood-bark .accordion-item.active .icon,
-.hollywood-bark .accordion-item.active .title,
-.hollywood-bark .social-icon i,
-.hollywood-bark .copyrighttwo {
-  background-color: var(--hb-sky);
+.hollywood-bark .hb-header .navbar-links a[href="#booking"],
+.hollywood-bark .hb-menu-toggle {
+  background: var(--hb-blush);
+  color: var(--hb-deep);
+}
+.hollywood-bark .package-text > i {
+  background-color: var(--hb-blush);
+}
+.hollywood-bark .accordion-item .title {
+  background: var(--hb-cream);
+  color: var(--hb-deep);
+}
+.hollywood-bark .accordion-item .icon {
+  background: var(--hb-blush);
+}
+.hollywood-bark .accordion-item .icon:before,
+.hollywood-bark .accordion-item .icon:after {
+  background: var(--hb-raspberry);
+}
+.hollywood-bark .accordion-item.active .title {
+  background: var(--hb-raspberry);
+  color: var(--hb-cream);
+}
+.hollywood-bark .accordion-item.active .icon {
+  background: var(--hb-cream);
 }
 .hollywood-bark .accordion-item.active .icon:before {
-  background-color: var(--hb-blue-dark);
+  background: var(--hb-raspberry);
 }
+.hollywood-bark .accordion-item .content p,
+.hollywood-bark .hb-policy-list li {
+  color: var(--hb-plum);
+}
+.hollywood-bark :is(th, td) { border-color: var(--hb-petal); }
+.hollywood-bark thead { background: var(--hb-blush); }
 .hollywood-bark .pets-icon:nth-child(n) {
-  background-color: var(--hb-blue-wash);
-  border-color: var(--hb-sky);
+  background: var(--hb-blush);
+  border-color: var(--hb-petal);
 }
-.hollywood-bark .pets-icon:nth-child(even) {
-  background-color: #e2f2ff;
-}
+.hollywood-bark .pets-icon:nth-child(even) { background: var(--hb-cream); }
 .hollywood-bark .pets-icon:hover {
-  background-color: #fff;
-  border-color: var(--hb-blue);
+  background: var(--hb-cream);
+  border-color: var(--hb-raspberry);
 }
 .hollywood-bark .pets-icon > i,
 .hollywood-bark .hb-step-number,
 .hollywood-bark .hb-step .provide-img i {
-  color: var(--hb-blue);
+  color: var(--hb-raspberry);
 }
-/* Recolor decoration only; photographs retain their original colors. */
+.hollywood-bark .hb-step {
+  border: 1px solid var(--hb-petal);
+  background: var(--hb-blush);
+}
+.hollywood-bark .row > div:nth-child(2) > .hb-step { background: var(--hb-cream); }
+.hollywood-bark .row > div:nth-child(3) > .hb-step { background: var(--hb-blush); }
+/* Tint decorative artwork only. Photographs retain their natural colors. */
 .hollywood-bark .hero-shaps-2,
 .hollywood-bark .hero-shaps-3,
 .hollywood-bark .hero-shaps-4,
 .hollywood-bark .heading > img,
 .hollywood-bark .hb-review-seal > img,
 .hollywood-bark .hb-policy-art,
-.hollywood-bark .package-text > i img {
-  filter: var(--hb-art-blue);
+.hollywood-bark .package-text > i img,
+.hollywood-bark .hero-two:before {
+  filter: var(--hb-art-raspberry);
 }
-.hollywood-bark .hero-two:before { filter: var(--hb-art-blue); }
+.hollywood-bark .hero-two-slider .owl-nav i {
+  color: var(--hb-deep);
+  background: var(--hb-cream);
+  border-color: var(--hb-petal);
+}
+.hollywood-bark .hero-two-slider .owl-nav i:hover {
+  color: var(--hb-cream);
+  background: var(--hb-raspberry);
+  border-color: var(--hb-raspberry);
+}
+.hollywood-bark .hb-carousel-pause {
+  color: var(--hb-plum);
+  background: var(--hb-cream);
+  border-color: var(--hb-petal);
+}
 .hollywood-bark #progress {
-  /* custom.js writes an inline orange gradient; keep that plugin's behavior
-     while replacing its colors via the progress custom property. */
-  background: conic-gradient(var(--hb-blue) var(--hb-scroll, 0%), #fff 0) !important;
+  /* Overrides the template plugin's inline gradient without changing it. */
+  background: conic-gradient(var(--hb-raspberry) var(--hb-scroll, 0%), var(--hb-cream) 0) !important;
 }
-.hollywood-bark #progress-value i { color: var(--hb-blue); }
+.hollywood-bark #progress-value { background: var(--hb-cream); }
+.hollywood-bark #progress-value i { color: var(--hb-raspberry); }
 .hb-carousel-controls { justify-content: flex-end; }
 .hb-reviews .button { margin-top: 26px; }
 .hb-returning-clients {
@@ -99,8 +182,8 @@
   padding: 26px;
   max-width: 800px;
   text-align: center;
-  background: var(--hb-blue-wash);
-  border: 1px solid var(--hb-sky);
+  background: var(--hb-blush);
+  border: 1px solid var(--hb-petal);
   border-radius: 22px;
 }
 .hb-returning-clients p { font-weight: 600; }
@@ -112,73 +195,99 @@
   margin-top: 14px;
 }
 .hb-returning-actions a {
-  color: var(--hb-blue-dark);
+  color: var(--hb-deep);
   text-decoration: underline;
   text-underline-offset: 4px;
   font-weight: 600;
 }
-@media (max-width: 575px) {
-  .hb-returning-clients { padding: 22px 18px; }
-  .hb-returning-clients p { font-size: 16px; }
-}
+.hollywood-bark .hb-contact-card,
+.hollywood-bark .hb-contact-accent { background: var(--hb-cream); }
 .hollywood-bark footer.two {
-  background-color: var(--hb-blue-wash) !important;
-  background-image: linear-gradient(rgba(239, 248, 255, .92), rgba(239, 248, 255, .92)), url('../img/footer-1.png') !important;
-  background-blend-mode: normal;
+  background: var(--hb-raspberry);
 }
-/* This illustration has an opaque white canvas; keep it light rather than
-   applying the single-color filter used for transparent decorative assets. */
-.hollywood-bark footer.two:before {
-  filter: grayscale(1);
-  mix-blend-mode: multiply;
-  opacity: .16;
+/* The original template forces this white overlay with !important. */
+.hollywood-bark footer.two:before { display: none !important; }
+.hollywood-bark footer :is(h3, p, small, a, strong) {
+  color: var(--hb-cream);
 }
-.hollywood-bark .social-icon i { color: var(--hb-blue); }
-.hollywood-bark .social-icon i:hover { color: #fff; }
-
-/* Logo prepared from the owner-supplied flyer reference. Keep its full artwork
-   and proportions; replace the PNG with the original master when available. */
-.hollywood-bark .hb-header .hb-brand .hb-logo {
-  width: 120px;
+.hollywood-bark footer .hb-brand:hover,
+.hollywood-bark footer .widget-title li a:hover {
+  color: var(--hb-blush);
+}
+.hollywood-bark footer .button {
+  color: var(--hb-deep);
+  background: var(--hb-cream);
+}
+.hollywood-bark footer .button:hover {
+  background: var(--hb-blush);
+  color: var(--hb-deep);
+}
+.hollywood-bark footer .button:before { border-color: var(--hb-cream); }
+.hollywood-bark footer .widget-title .boder { background: var(--hb-petal); }
+.hollywood-bark .copyrighttwo { background: var(--hb-deep); }
+.hollywood-bark .social-icon i {
+  background: var(--hb-cream);
+  color: var(--hb-raspberry);
+}
+.hollywood-bark .social-icon i:hover { background: var(--hb-blush); }
+/* The new reference symbol uses a mask: an exact brand-color silhouette on
+   light backgrounds and a cream inverse on raspberry, with no black matte. */
+.hollywood-bark .hb-brand .hb-logo {
+  display: block;
+  flex-shrink: 0;
+  width: 72px;
   height: auto;
-  max-width: 100%;
-  object-fit: contain;
+  aspect-ratio: 3 / 2;
+  background: var(--hb-raspberry);
+  -webkit-mask: url('../img/hollywood-bark-mark-raspberry.png') center / contain no-repeat;
+  mask: url('../img/hollywood-bark-mark-raspberry.png') center / contain no-repeat;
+}
+.hollywood-bark footer .hb-brand {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
 }
 .hollywood-bark footer .hb-brand .hb-logo {
-  width: 264px;
-  height: auto;
-  max-width: 100%;
-  object-fit: contain;
+  width: 160px;
+  background: var(--hb-cream);
 }
-.hollywood-bark .hb-header .bottom-bar { padding-top: 4px; padding-bottom: 4px; }
-@media (max-width: 575px) {
-  .hollywood-bark .hb-header .hb-brand .hb-logo { width: 80px; }
-}
-
-/* The original template typefaces, with a compact menu logo and wordmark. */
-.hb-header .hb-wordmark strong {
+.hb-wordmark strong {
   display: block;
   font-family: 'DynaPuff', sans-serif;
   font-size: 23px;
   font-weight: 600;
   line-height: 1.2;
 }
-.hb-header .hb-wordmark small {
+.hb-wordmark small {
   font-family: 'Anybody', sans-serif;
   font-size: 10px;
   font-weight: 400;
   letter-spacing: 1px;
   margin-top: 7px;
 }
-.hb-header .hb-brand .hb-logo { flex-shrink: 0; }
+.hollywood-bark footer .hb-wordmark strong { font-size: 28px; }
+.hollywood-bark .hb-header .bottom-bar { padding-top: 14px; padding-bottom: 14px; }
 @media (max-width: 575px) {
+  .hb-returning-clients { padding: 22px 18px; }
+  .hb-returning-clients p { font-size: 16px; }
   .hb-header .bottom-bar { gap: 12px; }
-  .hb-header .hb-brand { gap: 5px; }
+  .hb-header .hb-brand { gap: 8px; }
   .hb-header .hb-wordmark strong { font-size: 18px; }
   .hb-header .hb-wordmark small { font-size: 8px; letter-spacing: .4px; }
   .hb-header .hb-menu-toggle span { display: none; }
+  .hollywood-bark .hb-header .hb-brand .hb-logo { width: 56px; }
 }
 @media (max-width: 359px) {
-  .hollywood-bark .hb-header .hb-brand .hb-logo { width: 64px; }
+  .hollywood-bark .hb-header .hb-brand .hb-logo { width: 44px; }
   .hb-header .hb-wordmark strong { font-size: 16px; }
 }
+
+/* Replace the template's remaining cool-white header surface and gray copy. */
+.hollywood-bark .hb-header .bottom-bar { background-color: var(--hb-cream); }
+.hollywood-bark .hb-header .navbar-links li > a { color: var(--hb-plum); }
+.hollywood-bark .hb-header .navbar-links li > a:hover,
+.hollywood-bark .hb-header .navbar-links li > a[aria-current="location"] {
+  color: var(--hb-raspberry);
+}
+.hollywood-bark .package-text :is(li, span) { color: var(--hb-plum); }

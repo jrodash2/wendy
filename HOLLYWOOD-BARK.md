@@ -16,9 +16,11 @@ Open the server's root path. Deploy `main_files` as a static site with `index.ht
 
 - `main_files/index.html`: one-page English content, pricing, booking and policies. The latest owner-approved corrections take precedence over `website-copy-draft.pdf`.
 - `main_files/assets/css/hollywood-bark.css`: responsive layout, navigation, focus styles and reduced-motion support.
-- `main_files/assets/css/hollywood-brand.css`: scoped blue/celeste palette using brand blue `#1663B4`; includes decorated cards, buttons, accordions, loading animation, footer and scroll-to-top indicator. Source photographs retain their original colors.
+- `main_files/assets/css/hollywood-brand.css`: final blush/raspberry palette approved by Wendy on November 13, 2026; includes decorated cards, buttons, accordions, loading animation, footer and scroll-to-top indicator. Source photographs retain their original colors.
 - `main_files/assets/js/hollywood-bark.js`: confirmed phone number in one `contact` object, mobile menu, active section, accessible animated accordions, carousel controls, scroll reveals and branded scroll progress.
-- `main_files/assets/img/paw-blue.svg`: generic blue paw favicon, not the official business logo.
+- `main_files/assets/img/favicon.svg`: petal/raspberry paw-and-heart favicon.
+- `main_files/assets/img/hollywood-bark-mark-raspberry.png`: transparent paw/heart/dog/cat symbol prepared from the supplied November logo reference.
+- `docs/brand/pink-palette-final-nov2026.html`: the owner-supplied palette reference, archived as documentation outside the public site root.
 - `main_files/assets/css/hollywood-fonts.css` and `main_files/assets/fonts/hollywood-bark/`: original Anybody and DynaPuff fonts with their SIL Open Font Licenses, from the official google/fonts repository.
 
 Original carousel, template classes, decorations, hover effects and vendor scripts are retained. The unrelated demo content is not included in the landing page.
@@ -34,7 +36,9 @@ Original carousel, template classes, decorations, hover effects and vendor scrip
 
 ## Remaining assets
 
-The black tree/dog/cat logo is now displayed in the header and footer. `main_files/assets/img/hollywood-bark-logo.png` is a transparent image prepared with an image-editing model from the owner-supplied flyer reference. It is an adaptation of that reference, not the original vector/master artwork. Replace it with the original logo file when available for exact brand fidelity. The orange template icon remains removed. The generic blue paw favicon is separate from the business logo.
+The current logo is the paw/heart with dog and cat, alongside the Hollywood Bark wordmark and Pet Sitting Services LLC subtitle. The symbol was prepared with an image-editing model from the owner-supplied November logo reference; it is an adaptation, not the original vector/master file. CSS masks render it in exact raspberry on light surfaces and cream on the raspberry footer. The previous tree logo file is retained only as a historical asset and is no longer used by the landing page.
+
+The final palette replaces the previous blue scheme. Its six tokens live in `hollywood-brand.css`: blush `#F5D7E1`, raspberry `#A90A41`, deep raspberry `#790A2B`, petal `#D990AB`, cream `#FDF7F3`, and plum text `#4A1224`. Petal is used for borders and decoration, not small reading text. Template animations and photographs retain their behavior/colors. The November written request takes precedence over the old reference HTML’s historical note that the logo concept was pending.
 
 Real Wendy/pack photos and permission-approved client quotes will be supplied later. Existing template photographs remain; no fictitious testimonials were added. Public placeholder notes have been removed. The review-count claim comes from the supplied business copy.
 
