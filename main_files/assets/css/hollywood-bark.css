@@ -41,3 +41,8 @@ body.hollywood-bark{color:var(--hb-ink)}
 .hollywood-bark .hero-two:before{left:82%;top:48%;opacity:.18;pointer-events:none}
 .hollywood-bark .package-text .button{background:var(--hb-accent);color:var(--hb-plum);border-radius:30px}
 .hb-text-link .fa-arrow-right{margin-left:6px;font-size:12px}
+
+.hollywood-bark .hero-two-img .hb-feature-photo {
+  height: auto;
+  border-radius: 26px;
+}
